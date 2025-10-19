@@ -1,0 +1,7 @@
+echo "# lab3ctest" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/kenkaiR2025/lab3ctest.git
+git push -u origin main
